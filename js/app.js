@@ -21,7 +21,7 @@
     }
   }
 
-  applyTheme(document.documentElement.dataset.theme || 'light');
+  applyTheme('light');
 
   if (toggle) {
     toggle.addEventListener('click', () => {
@@ -59,26 +59,6 @@
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeMenu();
     });
-  }
-
-  /* ---------- Reveal on scroll ---------- */
-  const revealEls = root.querySelectorAll('.section, .tl-card, .card, .skill-group, .contact-card');
-  if ('IntersectionObserver' in window) {
-    revealEls.forEach((el) => el.classList.add('reveal'));
-    const io = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in');
-            io.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -40px 0px' }
-    );
-    revealEls.forEach((el) => io.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('in'));
   }
 
   /* ---------- Active nav link on scroll ---------- */
