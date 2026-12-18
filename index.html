@@ -3,143 +3,195 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sarvesh Shelke | AI Engineer on AWS</title>
-  <meta name="description" content="Sarvesh Shelke — Software Engineer with 2 years of experience building production AI systems on AWS." />
+  <title>Sarvesh Shelke | Python Backend & GenAI Engineer</title>
+  <meta name="description" content="Sarvesh Shelke — Software Engineer specializing in Python backends, Generative AI systems, and AWS infrastructure. Production RAG chatbots, LLM agents, and model optimization." />
   <meta name="author" content="Sarvesh Shelke" />
   <link rel="canonical" href="https://sarveshshelke.dev/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Sarvesh Shelke" />
-  <meta property="og:title" content="Sarvesh Shelke | AI Engineer on AWS" />
-  <meta property="og:description" content="Software Engineer with 2 years of experience building production AI systems on AWS." />
+  <meta property="og:title" content="Sarvesh Shelke | Python Backend & GenAI Engineer" />
+  <meta property="og:description" content="Production AI systems on AWS · RAG chatbots · LLM agents · Python backends" />
   <meta property="og:url" content="https://sarveshshelke.dev/" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#f7f6f2" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d0d12' rx='8'/%3E%3Cpath d='M10 10h12v2H10zM10 14h12v2H10zM10 18h8v2h-8z' fill='%232d4bff'/%3E%3C/svg%3E" />
+  <meta name="theme-color" content="#0a0a0f" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0f' rx='8'/%3E%3Cpath d='M10 10h12v2H10zM10 14h12v2H10zM10 18h8v2h-8z' fill='%2322d3ee'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <div id="root">
-    <header class="shell" id="home">
-      <div class="wrap">
-        <nav class="nav">
-          <a class="brand" href="#home">SS.</a>
-          <div class="nav-actions">
-            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme">
-              <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-              </svg>
-              <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <circle cx="12" cy="12" r="4" />
-                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-              </svg>
-            </button>
-            <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-          </div>
-          <ul class="nav-list">
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
+    <!-- Background effects -->
+    <div class="bg-mesh"></div>
+    <div class="bg-glow"></div>
+    <div class="bg-grid"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="main-nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#home">SS<span>.</span></a>
+        <ul class="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch theme" title="Toggle theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          </button>
+          <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
       </div>
-      <div class="hero">
-        <div class="hero-inner wrap">
-          <div class="hero-copy">
-            <span class="kicker">Software Engineer · AI on AWS</span>
-            <h1>I build production AI systems <span class="accent">that ship.</span></h1>
-            <p class="lead">
-              2 years of experience shipping LLM agents, RAG pipelines, and model optimization on AWS.
-              Built a banking RAG chatbot that cut support tickets <strong>85–90%</strong>, and an automated ML pipeline
-              now used by <strong>50 clients</strong>. End-to-end ownership — from development to deployment.
-            </p>
-            <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">View work</a>
-              <a href="#contact" class="btn btn-outline">Get in touch</a>
-              <a href="resume.html" class="btn btn-ghost">Resume</a>
-            </div>
-            <div class="hero-stats">
-              <div class="stat"><span class="stat-value">85–90%</span><span class="stat-label">support tickets cut by RAG chatbot</span></div>
-              <div class="stat"><span class="stat-value">50+</span><span class="stat-label">clients using the ML pipeline</span></div>
-              <div class="stat"><span class="stat-value">11.9M+</span><span class="stat-label">LLM input tokens in production</span></div>
-              <div class="stat"><span class="stat-value">3×</span><span class="stat-label">CPU speedup via ONNX + INT8</span></div>
-            </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="hero-content reveal">
+          <div class="hero-kicker">
+            <span class="status-dot"></span>
+            <span>Open to work · AI Engineer</span>
           </div>
-          <div class="hero-visual" aria-hidden="true">
-            <div class="glow"></div>
-            <div class="visual-panel">
-              <div class="panel-bar">
-                <i></i><i></i><i></i>
-                <span class="panel-title">request · 2.6k</span>
-              </div>
-              <div class="chip-grid">
-                <div class="chip">Bedrock AgentCore</div>
-                <div class="chip">LangGraph</div>
-                <div class="chip chip-green">OpenSearch</div>
-                <div class="chip">SageMaker</div>
-                <div class="chip chip-green">ONNX · INT8</div>
-                <div class="chip">EKS · ArgoCD</div>
-                <div class="chip">Strands SDK</div>
-                <div class="chip chip-green">Kafka (MSK)</div>
-              </div>
-              <div class="panel-foot">
-                <span>latency <b>~5s</b></span>
-                <span>tokens <b>11.9M</b></span>
-                <span>tickets cut <b>85–90%</b></span>
-              </div>
+          <h1 class="hero-title">
+            I build <span class="hl-blue">Python</span> backends, <span class="hl-violet">GenAI</span> systems,
+            and scalable <span class="hl-blue">Backend</span> infrastructure.
+          </h1>
+          <p class="hero-lead">
+            Software Engineer with 2 years of experience shipping production AI systems on AWS.
+            Built a banking RAG chatbot that cut support tickets <strong>85–90%</strong>, and an automated ML pipeline
+            used by <strong>50+ clients</strong>. End-to-end ownership — from development to deployment.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+            <a href="resume.html" class="btn btn-ghost">Resume</a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/sarv18" target="_blank" rel="noopener" class="social" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-4.82 0-2.08-1.06-4-2.73-5.39-.34-.31-.62-.72-.89-1.07-.76-1.29-2.05-2.13-2.31-3.17-.26-.96-.29-1.95-.29-2.95 0-3.28-2.08-6-5-6-1.13 0-2.18.25-3.07.72-.91-.58-2.16-.9-3.57-.9-2.79 0-5 2.24-5 5 0 1 .29 1.95.83 2.72-.8-.25-1.71-.41-2.62-.59-.89-1.57-.32-3.47.63-4.18 0-2.12 1.77-3.85 3.88-3.85 1.02 0 1.96.37 2.62.97.41-1.26 1.42-2.16 2.7-2.16 1.06 0 2 .58 2.62 1.48 0 0 .98-2.29 4.33-2.72 1.46-.48 2.94-.72 4.42-.72 1.49 0 2.96.24 4.42.72 3.34.43 4.33 2.72 4.33 2.72-.15.08-.31.16-.46.24 1.19 1.29 1.99 2.93 1.99 4.94 0 3.28-2.08 6-5 6a5.94 5.94 0 0 1-3.79-1.27c.24-.84.36-1.71.36-2.61 0-1-.02-1.98-.09-2.95a3 3 0 0 0-.35-.99"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/sarvesh-shelke/" target="_blank" rel="noopener" class="social" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2" stroke="currentColor"/></svg>
+            </a>
+            <a href="mailto:sarveshshelke01@gmail.com" class="social" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-right">
+          <div class="profile-card">
+            <div class="profile-ring"></div>
+            <div class="profile-avatar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <div class="profile-stats">
+              <div class="stat"><span class="stat-value">2+</span><span class="stat-label">Years</span></div>
+              <div class="stat"><span class="stat-value">50+</span><span class="stat-label">Clients</span></div>
+              <div class="stat"><span class="stat-value">85–90%</span><span class="stat-label">Tickets Cut</span></div>
             </div>
           </div>
         </div>
       </div>
     </header>
 
-    <section id="experience" class="section section-bg">
+    <!-- About -->
+    <section class="section section-bg" id="about">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-grid reveal reveal-up">
+          <div class="about-text">
+            <p>
+              I'm a <strong>Python Backend &amp; Generative AI Engineer</strong> with 2 years of experience
+              building production AI systems on AWS. My work spans RAG chatbots, LLM agents, hybrid search,
+              and model optimization — from development to deployment.
+            </p>
+            <p>
+              I specialize in turning complex AI research into reliable, scalable products. Whether it's
+              fine-tuning ELECTRA on 180k+ samples, quantizing models with ONNX/INT8, or orchestrating
+              ingestion pipelines across 8+ data channels, I focus on measurable impact and clean engineering.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <span class="highlight-number">85–90%</span>
+                <span class="highlight-text">support tickets cut by RAG chatbot</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-number">50+</span>
+                <span class="highlight-text">clients using the ML pipeline</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-number">11.9M+</span>
+                <span class="highlight-text">LLM input tokens in production</span>
+              </div>
+              <div class="highlight">
+                <span class="highlight-number">3×</span>
+                <span class="highlight-text">CPU speedup via ONNX + INT8</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-visual reveal reveal-right">
+            <div class="tech-cluster">
+              <div class="node node-blue">Python</div>
+              <div class="node node-violet">FastAPI</div>
+              <div class="node node-blue">LangChain</div>
+              <div class="node node-violet">LangGraph</div>
+              <div class="node node-blue">AWS Bedrock</div>
+              <div class="node node-violet">OpenSearch</div>
+              <div class="node node-blue">ONNX</div>
+              <div class="node node-violet">Kafka</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
           <h2 class="section-title">Experience</h2>
           <a href="resume.html" class="section-link">Full résumé →</a>
         </div>
-        <div class="timeline">
+        <div class="timeline reveal reveal-up">
           <div class="tl-item">
             <div class="tl-line">
               <div class="tl-rail"></div>
               <div class="tl-dot"></div>
             </div>
-            <div class="tl-card">
+            <div class="tl-card reveal reveal-left">
               <div class="tl-head">
+                <div class="tl-badge">Previous Employment</div>
                 <h3>Software Engineer</h3>
-                <span class="tl-date">2025–2026</span>
+                <span class="tl-date">Jan 2025 – Nov 2026</span>
               </div>
               <p class="tl-org">Locobuzz Solutions Pvt Ltd · Sole AI Engineer</p>
               <ul class="tl-list">
                 <li>
-                  <strong>Enterprise RAG Chatbot</strong> (Banking client) — Designed and deployed a production RAG chatbot that
-                  reduced support tickets <strong>85–90%</strong> through accurate automated answers. Bedrock AgentCore,
-                  Strands Agents SDK, OpenSearch hybrid search (BM25 + kNN), Cohere embeddings and Guardrails.
-                  Handled <strong>2,630+ LLM calls (11.9M+ input tokens)</strong> at ~5s latency via SSE on EKS/ArgoCD.
+                  <strong>Enterprise RAG Chatbot</strong> (Banking client) — Production RAG chatbot that
+                  reduced support tickets <strong>85–90%</strong>. Bedrock AgentCore, Strands Agents SDK,
+                  OpenSearch hybrid search (BM25 + kNN), Cohere embeddings and Guardrails.
+                  2,630+ LLM calls (11.9M+ input tokens) at ~5s latency via SSE on EKS/ArgoCD.
                 </li>
                 <li>
-                  <strong>Automated ML Pipeline — AI Actionability</strong> — AWS SageMaker pipeline replacing manual tagging
-                  and Colab workflows (used by <strong>50 clients</strong>). Fine-tuned ELECTRA on 180,257 training and
-                  10,000 evaluation samples; 95%+ target accuracy with positive-class F1 optimization on 7% class imbalance.
+                  <strong>Automated ML Pipeline</strong> — AWS SageMaker pipeline replacing manual tagging
+                  and Colab workflows (used by <strong>50 clients</strong>). Fine-tuned ELECTRA on
+                  180,257 training samples with 95%+ target accuracy and F1 optimization on 7% imbalance.
                 </li>
                 <li>
-                  <strong>Response Genie — Contextual RAG</strong> — LangChain + AWS Bedrock RAG pipeline using multi-turn
-                  conversation history for contextually accurate customer responses at scale (used by 30 clients).
+                  <strong>Response Genie — Contextual RAG</strong> — LangChain + AWS Bedrock RAG pipeline
+                  using multi-turn conversation history (used by 30 clients).
                 </li>
                 <li>
-                  <strong>Model Quantization & ONNX Optimization</strong> — Sped up inference <strong>1.5×–2×</strong> with
-                  ELECTRA INT8 quantization; compressed NLP/sentiment models ~87.5% (<strong>1 GB → 125 MB</strong>) via ONNX,
-                  ~3× CPU speedup with zero label degradation.
-                </li>
-                <li>
-                  <strong>CX Unification & Data Pipelines</strong> — Python ingestion services across 8+ channels
-                  (Reddit, Play Store, Tripadvisor, Glassdoor, Booking.com, Zomato, Webz) on Kafka, Redis and ClickHouse.
-                  Rebuilt the Reddit scraper on RSS/Atom feeds: 100 posts in ~2.5s with 0 exceptions across 104 tests.
+                  <strong>Model Quantization & ONNX</strong> — 1.5×–2× inference speedup with ELECTRA INT8;
+                  compressed models ~87.5% (1 GB → 125 MB) via ONNX, ~3× CPU speedup with zero label degradation.
                 </li>
               </ul>
             </div>
@@ -149,10 +201,11 @@
               <div class="tl-rail"></div>
               <div class="tl-dot"></div>
             </div>
-            <div class="tl-card">
+            <div class="tl-card reveal reveal-left">
               <div class="tl-head">
+                <div class="tl-badge">Previous Employment</div>
                 <h3>Python FastAPI Full Stack Intern</h3>
-                <span class="tl-date">2024–2025</span>
+                <span class="tl-date">Aug 2024 – Jan 2025</span>
               </div>
               <p class="tl-org">BridgeLabz</p>
               <ul class="tl-list">
@@ -164,127 +217,201 @@
       </div>
     </section>
 
-    <section id="projects" class="section">
+    <!-- Projects -->
+    <section class="section section-bg" id="projects">
       <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
           <h2 class="section-title">Selected Projects</h2>
-          <p class="section-desc">A few things I've built — from RAG systems to full-stack apps.</p>
+          <p class="section-desc">Production-grade systems — from RAG architectures to full-stack applications.</p>
         </div>
-        <div class="grid-projects" id="project-grid">
-          <article class="card project" data-tags="RAG · AWS · LangChain · Bedrock">
-            <div class="card-head">
-              <span class="chip chip-small chip-blue">RAG Chatbot</span>
-              <h3>Enterprise RAG Chatbot</h3>
+        <div class="grid-projects reveal reveal-up">
+          <!-- RAG Chatbot -->
+          <article class="card project project-rag" data-tags="RAG · AWS · LangChain · Bedrock">
+            <div class="card-visual">
+              <div class="illustration ill-rag">
+                <div class="doc-stack">
+                  <div class="doc"></div>
+                  <div class="doc doc-offset"></div>
+                  <div class="doc doc-offset-2"></div>
+                </div>
+                <div class="arrow arrow-down"></div>
+                <div class="chat-bubble"></div>
+                <div class="sparkle"></div>
+              </div>
             </div>
-            <p>Production RAG chatbot for a banking client that cut support tickets by 85–90%. Bedrock AgentCore, Strands Agents, OpenSearch hybrid search (BM25 + kNN), Cohere embeddings and Guardrails; ~5s latency via SSE on EKS/ArgoCD.</p>
-            <ul class="tags"><li>Python</li><li>Strands Agents</li><li>OpenSearch</li><li>AWS Bedrock</li><li>EKS</li></ul>
-            <a href="#contact" class="card-link">Learn more<span class="arrow">→</span></a>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="chip chip-small chip-blue">RAG Chatbot</span>
+                <h3>Enterprise RAG Chatbot</h3>
+              </div>
+              <p>Production RAG chatbot for a banking client that cut support tickets by 85–90%. Bedrock AgentCore, Strands Agents, OpenSearch hybrid search (BM25 + kNN), Cohere embeddings and Guardrails; ~5s latency via SSE on EKS/ArgoCD.</p>
+              <ul class="tags"><li>Python</li><li>Strands Agents</li><li>OpenSearch</li><li>AWS Bedrock</li><li>EKS</li></ul>
+              <a href="#contact" class="card-link">View Details<span class="arrow">→</span></a>
+            </div>
           </article>
-          <article class="card project" data-tags="ML · SageMaker · ELECTRA">
-            <div class="card-head">
-              <span class="chip chip-small chip-green-bg">ML Pipeline</span>
-              <h3>Automated ML Pipeline</h3>
+          <!-- Response Genie -->
+          <article class="card project project-genie" data-tags="RAG · LangChain · Bedrock">
+            <div class="card-visual">
+              <div class="illustration ill-genie">
+                <div class="genie-core"></div>
+                <div class="genie-ring ring-1"></div>
+                <div class="genie-ring ring-2"></div>
+                <div class="sparkle s1"></div>
+                <div class="sparkle s2"></div>
+                <div class="sparkle s3"></div>
+              </div>
             </div>
-            <p>AWS SageMaker pipeline that replaced manual tagging and Colab workflows, used by 50 clients. Fine-tuned ELECTRA on 180,257 training samples with 95%+ target accuracy and F1 optimization on 7% imbalance.</p>
-            <ul class="tags"><li>SageMaker</li><li>ELECTRA</li><li>F1 Optimization</li><li>AWS</li><li>Python</li></ul>
-            <a href="#contact" class="card-link">Learn more<span class="arrow">→</span></a>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="chip chip-small chip-violet">Contextual RAG</span>
+                <h3>Response Genie</h3>
+              </div>
+              <p>LangChain + AWS Bedrock RAG pipeline using multi-turn conversation history for contextually accurate customer responses at scale (used by 30 clients).</p>
+              <ul class="tags"><li>LangChain</li><li>AWS Bedrock</li><li>Multi-turn RAG</li></ul>
+              <a href="#contact" class="card-link">View Details<span class="arrow">→</span></a>
+            </div>
           </article>
-          <article class="card project" data-tags="ONNX · Quantization · Optimization">
-            <div class="card-head">
-              <span class="chip chip-small chip-blue">Optimization</span>
-              <h3>Model Quantization & ONNX</h3>
+          <!-- LangGraph -->
+          <article class="card project project-graph" data-tags="LangGraph · Multi-Agent · Python">
+            <div class="card-visual">
+              <div class="illustration ill-graph">
+                <div class="graph-node"></div>
+                <div class="graph-node node-offset"></div>
+                <div class="graph-node node-offset-2"></div>
+                <div class="graph-edge edge-1"></div>
+                <div class="graph-edge edge-2"></div>
+                <div class="graph-edge edge-3"></div>
+              </div>
             </div>
-            <p>Sped up inference 1.5×–2× with ELECTRA INT8 quantization and compressed models ~87.5% (1 GB → 125 MB) using ONNX — a ~3× CPU speedup with zero label degradation.</p>
-            <ul class="tags"><li>ONNX</li><li>INT8</li><li>ELECTRA</li><li>CPU Optimization</li></ul>
-            <a href="#contact" class="card-link">Learn more<span class="arrow">→</span></a>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="chip chip-small chip-blue">Multi-Agent</span>
+                <h3>LangGraph Workflow</h3>
+              </div>
+              <p>Multi-agent orchestration using LangGraph for stateful, cyclic AI workflows with conditional routing and memory persistence.</p>
+              <ul class="tags"><li>LangGraph</li><li>LangChain</li><li>Python</li><li>State Management</li></ul>
+              <a href="#contact" class="card-link">View Details<span class="arrow">→</span></a>
+            </div>
           </article>
-          <article class="card project" data-tags="FastAPI · PostgreSQL · Redis">
-            <div class="card-head">
-              <span class="chip chip-small chip-green-bg">Full-stack</span>
-              <h3>Fundoo Notes</h3>
+          <!-- NewzVerse -->
+          <article class="card project project-news" data-tags="News · NLP · Dashboard">
+            <div class="card-visual">
+              <div class="illustration ill-news">
+                <div class="news-bar b1"></div>
+                <div class="news-bar b2"></div>
+                <div class="news-bar b3"></div>
+                <div class="news-bar b4"></div>
+                <div class="news-bar b5"></div>
+                <div class="news-trend"></div>
+              </div>
             </div>
-            <p>Google Keep clone backend with collaborators, reminders and labels. FastAPI, JWT auth, email verification, Celery async tasks, Redis caching and rate limiting.</p>
-            <ul class="tags"><li>FastAPI</li><li>JWT</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li></ul>
-            <a href="#contact" class="card-link">Learn more<span class="arrow">→</span></a>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="chip chip-small chip-violet">News Intelligence</span>
+                <h3>NewzVerse</h3>
+              </div>
+              <p>News intelligence platform with AI-driven summarization, clustering, and recommendation services across multiple news sources.</p>
+              <ul class="tags"><li>NLP</li><li>Clustering</li><li>Recommendation</li><li>Python</li></ul>
+              <a href="#contact" class="card-link">View Details<span class="arrow">→</span></a>
+            </div>
           </article>
-          <article class="card project" data-tags="FastAPI · E-commerce · Microservices">
-            <div class="card-head">
-              <span class="chip chip-small chip-blue">E-commerce</span>
-              <h3>Book-Store Application</h3>
+          <!-- Fundoo Notes -->
+          <article class="card project project-notes" data-tags="FastAPI · PostgreSQL · Redis">
+            <div class="card-visual">
+              <div class="illustration ill-notes">
+                <div class="note n1"></div>
+                <div class="note n2"></div>
+                <div class="note n3"></div>
+              </div>
             </div>
-            <p>Microservices e-commerce order system on FastAPI, PostgreSQL and Redis with cart, order and inventory workflows and JWT-secured APIs.</p>
-            <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>JWT</li><li>Microservices</li></ul>
-            <a href="#contact" class="card-link">Learn more<span class="arrow">→</span></a>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="chip chip-small chip-blue">Full-stack</span>
+                <h3>Fundoo Notes</h3>
+              </div>
+              <p>Google Keep clone backend with collaborators, reminders and labels. FastAPI, JWT auth, email verification, Celery async tasks, Redis caching and rate limiting.</p>
+              <ul class="tags"><li>FastAPI</li><li>JWT</li><li>Celery</li><li>Redis</li><li>PostgreSQL</li></ul>
+              <a href="#contact" class="card-link">View Details<span class="arrow">→</span></a>
+            </div>
           </article>
-          <article class="card project" data-tags="RAG · Scraper · Kafka">
-            <div class="card-head">
-              <span class="chip chip-small chip-green-bg">Data Pipeline</span>
-              <h3>CX Unification Pipelines</h3>
+          <!-- Book Store -->
+          <article class="card project project-store" data-tags="FastAPI · E-commerce · Microservices">
+            <div class="card-visual">
+              <div class="illustration ill-store">
+                <div class="store-shelf"></div>
+                <div class="store-cart"></div>
+                <div class="store-tag"></div>
+              </div>
             </div>
-            <p>Python ingestion services across 8+ channels on Kafka, Redis and ClickHouse. Rebuilt the Reddit scraper on RSS/Atom feeds — 100 posts in ~2.5s with 0 exceptions across 104 tests.</p>
-            <ul class="tags"><li>Kafka</li><li>ClickHouse</li><li>Redis</li><li>RSS/Atom</li><li>Python</li></ul>
-            <a href="#contact" class="card-link">Learn more<span class="arrow">→</span></a>
+            <div class="card-body">
+              <div class="card-head">
+                <span class="chip chip-small chip-violet">E-commerce</span>
+                <h3>Book-Store Application</h3>
+              </div>
+              <p>Microservices e-commerce order system on FastAPI, PostgreSQL and Redis with cart, order and inventory workflows and JWT-secured APIs.</p>
+              <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>JWT</li><li>Microservices</li></ul>
+              <a href="#contact" class="card-link">View Details<span class="arrow">→</span></a>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section section-bg">
+    <!-- Skills -->
+    <section class="section" id="skills">
       <div class="wrap">
-        <div class="section-head">
-          <h2 class="section-title">Skills</h2>
-          <p class="section-desc">Tools and technologies I work with.</p>
+        <div class="section-head reveal">
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">Categorized by engineering domain.</p>
         </div>
-        <div class="skill-groups">
-          <div class="skill-group">
-            <h4>Languages & Frameworks</h4>
-            <ul class="pill-list">
-              <li>Python</li><li>FastAPI</li><li>Streamlit</li><li>LangChain</li><li>LangGraph</li><li>Strands Agents SDK</li>
-            </ul>
+        <div class="skill-grid reveal reveal-up">
+          <div class="skill-card skill-backend">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Backend Engineering</h3>
+            <p>Python, FastAPI, Streamlit, LangChain, LangGraph, Strands Agents SDK, Celery, JWT auth, microservices architecture.</p>
           </div>
-          <div class="skill-group">
-            <h4>AI / ML & NLP</h4>
-            <ul class="pill-list">
-              <li>LLMs</li><li>RAG</li><li>Hybrid Search (BM25 + kNN)</li><li>Prompt Engineering</li><li>ELECTRA</li><li>BERT</li><li>ONNX</li><li>INT8 Quantization</li><li>AWS Bedrock (Claude Haiku, Nova Lite)</li><li>Bedrock AgentCore & Guardrails</li><li>AWS SageMaker</li>
-            </ul>
+          <div class="skill-card skill-genai">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Generative AI</h3>
+            <p>LLMs, RAG, Hybrid Search (BM25 + kNN), Prompt Engineering, ELECTRA, BERT, ONNX, INT8 Quantization, AWS Bedrock, Bedrock AgentCore & Guardrails, AWS SageMaker.</p>
           </div>
-          <div class="skill-group">
-            <h4>Data & Infrastructure</h4>
-            <ul class="pill-list">
-              <li>SingleStore</li><li>OpenSearch</li><li>PostgreSQL</li><li>ClickHouse</li><li>Kafka (MSK)</li><li>Redis</li><li>AWS (Lambda, S3, EKS, ECR, CodeBuild)</li><li>Docker</li><li>SQL</li>
-            </ul>
+          <div class="skill-card skill-cloud">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 10h-4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2v4c0 1.1-.9 2-2 2zM13 20v-6c0-1.1-.9-2-2-2H7c-1.1 0-2 .9-2 2v6z"/></svg>
+            </div>
+            <h3>Cloud & Infrastructure</h3>
+            <p>AWS (Lambda, S3, EKS, ECR, CodeBuild), Docker, Kubernetes, ArgoCD, Cloudflare, MSK Kafka, SSE streaming.</p>
           </div>
-          <div class="skill-group">
-            <h4>Tools & Platforms</h4>
-            <ul class="pill-list">
-              <li>Git</li><li>GitHub</li><li>Cloudflare</li><li>Mailgun</li><li>Google Colab</li>
-            </ul>
+          <div class="skill-card skill-data">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Databases</h3>
+            <p>OpenSearch, PostgreSQL, SingleStore, ClickHouse, Redis, Kafka (MSK), SQL, vector search, hybrid search.</p>
+          </div>
+          <div class="skill-card skill-tools">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.52 3.14L3.34 14.32l-1.26 1.77L11 16l8-11z"/><path d="M18 8l-2 2 2 2M9 9l2 2-2 2"/></svg>
+            </div>
+            <h3>Developer Tools</h3>
+            <p>Git, GitHub, Cloudflare, Mailgun, Google Colab, GitHub Actions, Linux, API design, CI/CD pipelines.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="resume" class="section">
+    <!-- Contact -->
+    <section class="section section-bg" id="contact">
       <div class="wrap">
-        <div class="section-head">
-          <h2 class="section-title">Resume</h2>
-          <p class="section-desc">Download or view the full résumé.</p>
-        </div>
-        <div class="resume-actions">
-          <a href="resume.html" class="btn btn-primary">View résumé online</a>
-          <a href="https://drive.google.com/file/d/1RlCePekrZNJF1NenaiyoyC-KAUK9iUUB/view?usp=drive_link" class="btn btn-outline" target="_blank" rel="noopener">Download PDF</a>
-          <p class="resume-note">Opens your résumé PDF on Google Drive.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" class="section section-bg">
-      <div class="wrap">
-        <div class="section-head">
+        <div class="section-head reveal">
           <h2 class="section-title">Get in Touch</h2>
           <p class="section-desc">Open to AI engineering roles and freelance projects.</p>
         </div>
-        <div class="contact-grid">
+        <div class="contact-wrapper reveal reveal-up">
           <div class="contact-card">
             <h3>Say hello</h3>
             <ul class="contact-list">
@@ -292,25 +419,56 @@
               <li><span>Phone</span> <a href="tel:+918766552550">+91 8766552550</a></li>
               <li><span>Location</span> India</li>
             </ul>
+            <div class="socials">
+              <a href="https://github.com/sarv18" target="_blank" rel="noopener" class="social">GitHub</a>
+              <a href="https://www.linkedin.com/in/sarvesh-shelke/" target="_blank" rel="noopener" class="social">LinkedIn</a>
+            </div>
           </div>
-          <div class="contact-card">
-            <h3>Find me online</h3>
-            <ul class="contact-list">
-              <li><span>GitHub</span> <a href="https://github.com/sarv18" target="_blank" rel="noopener">github.com/sarv18</a></li>
-              <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/sarvesh-shelke/" target="_blank" rel="noopener">linkedin.com/in/sarvesh-shelke</a></li>
-            </ul>
+          <div class="contact-card contact-form-card">
+            <h3>Send a message</h3>
+            <form class="contact-form" id="contact-form">
+              <div class="form-group">
+                <label>Name</label>
+                <input type="text" name="name" required placeholder="Your name" data-fs-field />
+                <span data-fs-error="name" class="field-error"></span>
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" name="email" required placeholder="you@example.com" data-fs-field />
+                <span data-fs-error="email" class="field-error"></span>
+              </div>
+              <div class="form-group">
+                <label>Message</label>
+                <textarea name="message" rows="4" required placeholder="How can I help?" data-fs-field></textarea>
+                <span data-fs-error="message" class="field-error"></span>
+              </div>
+              <div data-fs-success class="form-status"></div>
+              <button type="submit" class="btn btn-primary" data-fs-submit-btn>Send Message</button>
+            </form>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Footer -->
     <footer class="section">
-      <div class="wrap">
-        <div class="footer-inner">
-          <div class="copy">© <span id="year"></span> Sarvesh Shelke. Built with care.</div>
-          <div class="footer-links">
-            <a href="#home">Home</a> · <a href="#projects">Projects</a> · <a href="#resume">Resume</a> · <a href="#contact">Contact</a>
-          </div>
+      <div class="wrap footer-inner reveal reveal-up">
+        <div class="footer-brand">
+          <div class="brand">SS<span>.</span></div>
+          <p>Python Backend &amp; GenAI Engineer · Building production AI systems on AWS.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <a href="resume.html">Resume</a>
+        </div>
+        <div class="footer-copy">
+          <p>© <span id="year"></span> Sarvesh Shelke. Built with care.</p>
+          <button class="btn-back-top" id="back-top" aria-label="Back to top">↑ Top</button>
         </div>
       </div>
     </footer>
